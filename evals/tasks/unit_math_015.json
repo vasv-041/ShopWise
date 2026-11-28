@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_015",
+  "type": "unit_math",
+  "description": "Compare Catch Iodised Salt 500g vs Saffola Oats 1kg unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Catch Iodised Salt 500g",
+        "brand": "Catch",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 15,
+        "category": "Spices"
+      },
+      {
+        "name": "Saffola Oats 1kg",
+        "brand": "Saffola",
+        "weight_g": 1000,
+        "volume_ml": null,
+        "price_inr": 189,
+        "category": "Grains"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 3.0,
+    "unit": "per_100g",
+    "best_value": "Catch Iodised Salt 500g"
+  }
+}

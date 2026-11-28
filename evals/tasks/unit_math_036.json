@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_036",
+  "type": "unit_math",
+  "description": "Compare Saffola Gold Oil 1L vs Fortune Rice Bran Oil 1L unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Saffola Gold Oil 1L",
+        "brand": "Saffola",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 185,
+        "category": "Oils"
+      },
+      {
+        "name": "Fortune Rice Bran Oil 1L",
+        "brand": "Fortune",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 145,
+        "category": "Oils"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 14.5,
+    "unit": "per_100ml",
+    "best_value": "Fortune Rice Bran Oil 1L"
+  }
+}

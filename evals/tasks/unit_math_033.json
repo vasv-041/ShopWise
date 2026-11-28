@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_033",
+  "type": "unit_math",
+  "description": "Compare Tata Salt 1kg vs Fortune Rice Bran Oil 1L unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Tata Salt 1kg",
+        "brand": "Tata",
+        "weight_g": 1000,
+        "volume_ml": null,
+        "price_inr": 24,
+        "category": "Spices"
+      },
+      {
+        "name": "Fortune Rice Bran Oil 1L",
+        "brand": "Fortune",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 145,
+        "category": "Oils"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 2.4,
+    "unit": "per_100g",
+    "best_value": "Tata Salt 1kg"
+  }
+}

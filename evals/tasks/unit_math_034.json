@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_034",
+  "type": "unit_math",
+  "description": "Compare Bru Instant Coffee 50g vs Tata Tea Gold 250g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Bru Instant Coffee 50g",
+        "brand": "Bru",
+        "weight_g": 50,
+        "volume_ml": null,
+        "price_inr": 165,
+        "category": "Beverages"
+      },
+      {
+        "name": "Tata Tea Gold 250g",
+        "brand": "Tata",
+        "weight_g": 250,
+        "volume_ml": null,
+        "price_inr": 85,
+        "category": "Beverages"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 34.0,
+    "unit": "per_100g",
+    "best_value": "Tata Tea Gold 250g"
+  }
+}

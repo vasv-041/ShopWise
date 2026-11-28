@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_005",
+  "type": "unit_math",
+  "description": "Compare Red Label Tea 250g vs Amul Pure Ghee 1L unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Red Label Tea 250g",
+        "brand": "Brooke Bond",
+        "weight_g": 250,
+        "volume_ml": null,
+        "price_inr": 90,
+        "category": "Beverages"
+      },
+      {
+        "name": "Amul Pure Ghee 1L",
+        "brand": "Amul",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 610,
+        "category": "Dairy"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 36.0,
+    "unit": "per_100g",
+    "best_value": "Red Label Tea 250g"
+  }
+}

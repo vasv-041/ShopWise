@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-beige:   #E9E0D2;
+    --color-ivory:   #F6F2EA;
+    --color-forest:  #71886A;
+    --color-charcoal:#383A38;
+    --color-muted:   #8C8982;
+    --color-brick:   #B8574B;
+    --color-slate:   #64889A;
+    --color-stone:   #D6D3CC;
+  }
+
+  body {
+    background-color: var(--color-beige);
+    color: var(--color-charcoal);
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-brand-ivory border border-brand-stone/30 rounded-2xl shadow-sm;
+  }
+
+  .btn-primary {
+    @apply bg-brand-forest hover:bg-brand-forestDark text-brand-ivory
+           font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors
+           focus:outline-none focus:ring-2 focus:ring-brand-forest/50;
+  }
+
+  .btn-secondary {
+    @apply bg-brand-beige hover:bg-brand-stone text-brand-charcoal
+           font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors border border-brand-stone/50;
+  }
+
+  .btn-danger {
+    @apply bg-brand-brick hover:bg-red-700 text-white
+           font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors;
+  }
+
+  .badge-best-value {
+    @apply bg-brand-forest text-brand-ivory text-[11px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wide;
+  }
+
+  .badge-offer {
+    @apply bg-brand-brick text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full;
+  }
+
+  .badge-info {
+    @apply bg-brand-slate text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full;
+  }
+
+  .input-search {
+    @apply w-full bg-white/80 border border-brand-stone/40 rounded-xl px-4 py-3
+           text-sm text-brand-charcoal placeholder:text-brand-muted
+           focus:outline-none focus:ring-2 focus:ring-brand-forest/40 transition;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--color-beige); }
+::-webkit-scrollbar-thumb { background: var(--color-stone); border-radius: 999px; }

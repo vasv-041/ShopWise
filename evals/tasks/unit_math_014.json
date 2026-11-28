@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_014",
+  "type": "unit_math",
+  "description": "Compare Red Label Tea 250g vs Mother Dairy Desi Ghee 500ml unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Red Label Tea 250g",
+        "brand": "Brooke Bond",
+        "weight_g": 250,
+        "volume_ml": null,
+        "price_inr": 90,
+        "category": "Beverages"
+      },
+      {
+        "name": "Mother Dairy Desi Ghee 500ml",
+        "brand": "Mother Dairy",
+        "weight_g": null,
+        "volume_ml": 500,
+        "price_inr": 390,
+        "category": "Dairy"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 36.0,
+    "unit": "per_100g",
+    "best_value": "Red Label Tea 250g"
+  }
+}

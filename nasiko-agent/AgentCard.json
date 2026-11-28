@@ -1,0 +1,26 @@
+{
+  "name": "shopwise-shopping-advisor",
+  "description": "Compares grocery value, answers shopping questions, and respects shopper constraints.",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "url": "http://localhost:8000/jsonrpc",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "skills": [
+    {
+      "id": "shopping-advice",
+      "name": "Shopping Advice",
+      "description": "Answers grocery comparison and value questions.",
+      "tags": ["shopping", "groceries", "unit-price"]
+    }
+  ]
+}

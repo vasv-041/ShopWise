@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_021",
+  "type": "unit_math",
+  "description": "Compare Tata Tea Gold 250g vs Fortune Rice Bran Oil 1L unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Tata Tea Gold 250g",
+        "brand": "Tata",
+        "weight_g": 250,
+        "volume_ml": null,
+        "price_inr": 85,
+        "category": "Beverages"
+      },
+      {
+        "name": "Fortune Rice Bran Oil 1L",
+        "brand": "Fortune",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 145,
+        "category": "Oils"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 14.5,
+    "unit": "per_100g",
+    "best_value": "Fortune Rice Bran Oil 1L"
+  }
+}

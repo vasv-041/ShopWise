@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_040",
+  "type": "unit_math",
+  "description": "Compare Amul Pure Ghee 1L vs Tata Tea Gold 250g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Amul Pure Ghee 1L",
+        "brand": "Amul",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 610,
+        "category": "Dairy"
+      },
+      {
+        "name": "Tata Tea Gold 250g",
+        "brand": "Tata",
+        "weight_g": 250,
+        "volume_ml": null,
+        "price_inr": 85,
+        "category": "Beverages"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 34.0,
+    "unit": "per_100ml",
+    "best_value": "Tata Tea Gold 250g"
+  }
+}

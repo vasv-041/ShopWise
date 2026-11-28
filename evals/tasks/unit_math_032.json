@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_032",
+  "type": "unit_math",
+  "description": "Compare Quaker Oats 500g vs Fortune Rice Bran Oil 1L unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Quaker Oats 500g",
+        "brand": "Quaker",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 109,
+        "category": "Grains"
+      },
+      {
+        "name": "Fortune Rice Bran Oil 1L",
+        "brand": "Fortune",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 145,
+        "category": "Oils"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 14.5,
+    "unit": "per_100g",
+    "best_value": "Fortune Rice Bran Oil 1L"
+  }
+}

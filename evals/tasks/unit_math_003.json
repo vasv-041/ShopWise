@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_003",
+  "type": "unit_math",
+  "description": "Compare Amul Butter 500g vs Tata Salt 1kg unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Amul Butter 500g",
+        "brand": "Amul",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 290,
+        "category": "Dairy"
+      },
+      {
+        "name": "Tata Salt 1kg",
+        "brand": "Tata",
+        "weight_g": 1000,
+        "volume_ml": null,
+        "price_inr": 24,
+        "category": "Spices"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 2.4,
+    "unit": "per_100g",
+    "best_value": "Tata Salt 1kg"
+  }
+}

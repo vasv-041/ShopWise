@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_009",
+  "type": "unit_math",
+  "description": "Compare Nescafe Classic 50g vs Aashirvaad Atta 5kg unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Nescafe Classic 50g",
+        "brand": "Nestle",
+        "weight_g": 50,
+        "volume_ml": null,
+        "price_inr": 185,
+        "category": "Beverages"
+      },
+      {
+        "name": "Aashirvaad Atta 5kg",
+        "brand": "Aashirvaad",
+        "weight_g": 5000,
+        "volume_ml": null,
+        "price_inr": 310,
+        "category": "Grains"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 6.2,
+    "unit": "per_100g",
+    "best_value": "Aashirvaad Atta 5kg"
+  }
+}

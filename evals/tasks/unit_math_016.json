@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_016",
+  "type": "unit_math",
+  "description": "Compare Aashirvaad Atta 5kg vs Red Label Tea 250g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Aashirvaad Atta 5kg",
+        "brand": "Aashirvaad",
+        "weight_g": 5000,
+        "volume_ml": null,
+        "price_inr": 310,
+        "category": "Grains"
+      },
+      {
+        "name": "Red Label Tea 250g",
+        "brand": "Brooke Bond",
+        "weight_g": 250,
+        "volume_ml": null,
+        "price_inr": 90,
+        "category": "Beverages"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 6.2,
+    "unit": "per_100g",
+    "best_value": "Aashirvaad Atta 5kg"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_007",
+  "type": "unit_math",
+  "description": "Compare Quaker Oats 500g vs Catch Iodised Salt 500g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Quaker Oats 500g",
+        "brand": "Quaker",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 109,
+        "category": "Grains"
+      },
+      {
+        "name": "Catch Iodised Salt 500g",
+        "brand": "Catch",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 15,
+        "category": "Spices"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 3.0,
+    "unit": "per_100g",
+    "best_value": "Catch Iodised Salt 500g"
+  }
+}
