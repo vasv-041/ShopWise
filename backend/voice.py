@@ -5,7 +5,7 @@ Uses httpx directly against ElevenLabs REST API so no extra SDK package is requi
 
 import os
 import httpx
-from fastapi import APIRouter
+from fastapi import APIRouter, HTTPException
 
 voice_router = APIRouter()
 
@@ -44,6 +44,11 @@ async def create_voice_session():
     """Create a new ElevenLabs Conversational AI session. Frontend uses the signed_url."""
     try:
         signed_url = await get_signed_url()
-        return {"signed_url": signed_url, "agent_id": AGENT_ID}
-    except Exception as e:
-        return {"error": str(e), "hint": "Set ELEVENLABS_API_KEY and ELEVENLABS_AGENT_ID in .env"}
+        return {"signed_url": signed_url}
+    except (ValueError, httpx.HTTPError, KeyError) as e:
+        # Do not return provider response bodies or credential-related details to clients.
+        raise HTTPException(
+            status_code=503,
+            detail="ElevenLabs voice is unavailable. Check the backend voice credentials and agent configuration.",
+        ) from e
+
