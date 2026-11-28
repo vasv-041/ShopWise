@@ -11,7 +11,12 @@ from datetime import datetime
 from pathlib import Path
 from typing import Optional
 
-DB_PATH = os.getenv("SHOPWISE_DB_PATH", os.path.join(os.path.dirname(__file__), "shopwise.db"))
+_default_db_path = (
+    os.path.join("/tmp", "shopwise.db")
+    if os.getenv("VERCEL") == "1"
+    else os.path.join(os.path.dirname(__file__), "shopwise.db")
+)
+DB_PATH = os.getenv("SHOPWISE_DB_PATH", _default_db_path)
 
 _firestore_client = None
 _db_backend = "sqlite"
@@ -500,3 +505,4 @@ async def list_eval_runs_db(limit: int = 20) -> list[dict]:
             }
             for r in rows
         ]
+
