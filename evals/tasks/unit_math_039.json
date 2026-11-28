@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_039",
+  "type": "unit_math",
+  "description": "Compare Nescafe Classic 50g vs Saffola Oats 1kg unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Nescafe Classic 50g",
+        "brand": "Nestle",
+        "weight_g": 50,
+        "volume_ml": null,
+        "price_inr": 185,
+        "category": "Beverages"
+      },
+      {
+        "name": "Saffola Oats 1kg",
+        "brand": "Saffola",
+        "weight_g": 1000,
+        "volume_ml": null,
+        "price_inr": 189,
+        "category": "Grains"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 18.9,
+    "unit": "per_100g",
+    "best_value": "Saffola Oats 1kg"
+  }
+}

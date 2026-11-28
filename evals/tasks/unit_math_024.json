@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_024",
+  "type": "unit_math",
+  "description": "Compare Mother Dairy Desi Ghee 500ml vs Aashirvaad Atta 5kg unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Mother Dairy Desi Ghee 500ml",
+        "brand": "Mother Dairy",
+        "weight_g": null,
+        "volume_ml": 500,
+        "price_inr": 390,
+        "category": "Dairy"
+      },
+      {
+        "name": "Aashirvaad Atta 5kg",
+        "brand": "Aashirvaad",
+        "weight_g": 5000,
+        "volume_ml": null,
+        "price_inr": 310,
+        "category": "Grains"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 6.2,
+    "unit": "per_100ml",
+    "best_value": "Aashirvaad Atta 5kg"
+  }
+}

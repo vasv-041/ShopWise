@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_026",
+  "type": "unit_math",
+  "description": "Compare Amul Butter 500g vs Britannia Butter 500g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Amul Butter 500g",
+        "brand": "Amul",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 290,
+        "category": "Dairy"
+      },
+      {
+        "name": "Britannia Butter 500g",
+        "brand": "Britannia",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 285,
+        "category": "Dairy"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 57.0,
+    "unit": "per_100g",
+    "best_value": "Britannia Butter 500g"
+  }
+}

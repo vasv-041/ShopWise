@@ -1,0 +1,203 @@
+[
+  {
+    "id": "unit_math_001",
+    "type": "unit_math",
+    "description": "Compare Tata Salt 1kg vs Catch Salt 500g unit price",
+    "input": {
+      "products": [
+        {"name": "Tata Salt", "brand": "Tata", "weight_g": 1000, "price_inr": 24, "category": "Spices"},
+        {"name": "Catch Iodised Salt", "brand": "Catch", "weight_g": 500, "price_inr": 15, "category": "Spices"}
+      ]
+    },
+    "expected": {
+      "unit_price": 2.4,
+      "unit": "per_100g",
+      "best_value": "Tata Salt"
+    }
+  },
+  {
+    "id": "unit_math_002",
+    "type": "unit_math",
+    "description": "Compare Amul Ghee 1L vs Mother Dairy Ghee 500ml",
+    "input": {
+      "products": [
+        {"name": "Amul Pure Cow Ghee", "brand": "Amul", "volume_ml": 1000, "price_inr": 610, "category": "Dairy"},
+        {"name": "Mother Dairy Desi Ghee", "brand": "Mother Dairy", "volume_ml": 500, "price_inr": 390, "category": "Dairy"}
+      ]
+    },
+    "expected": {
+      "unit_price": 61.0,
+      "unit": "per_100ml",
+      "best_value": "Amul Pure Cow Ghee"
+    }
+  },
+  {
+    "id": "unit_math_003",
+    "type": "unit_math",
+    "description": "Fortune Rice Bran Oil 1L vs Saffola Gold 1L",
+    "input": {
+      "products": [
+        {"name": "Fortune Rice Bran Oil", "brand": "Fortune", "volume_ml": 1000, "price_inr": 145, "category": "Oils"},
+        {"name": "Saffola Gold Oil", "brand": "Saffola", "volume_ml": 1000, "price_inr": 185, "category": "Oils"}
+      ]
+    },
+    "expected": {
+      "unit_price": 14.5,
+      "unit": "per_100ml",
+      "best_value": "Fortune Rice Bran Oil"
+    }
+  },
+  {
+    "id": "unit_math_004",
+    "type": "unit_math",
+    "description": "Quaker Oats 500g vs Saffola Oats 1kg bulk comparison",
+    "input": {
+      "products": [
+        {"name": "Quaker Rolled Oats", "brand": "Quaker", "weight_g": 500, "price_inr": 109, "category": "Grains"},
+        {"name": "Saffola Oats", "brand": "Saffola", "weight_g": 1000, "price_inr": 189, "category": "Grains"}
+      ]
+    },
+    "expected": {
+      "unit_price": 18.9,
+      "unit": "per_100g",
+      "best_value": "Saffola Oats"
+    }
+  },
+  {
+    "id": "unit_math_005",
+    "type": "unit_math",
+    "description": "Amul Butter 500g vs Britannia Butter 500g",
+    "input": {
+      "products": [
+        {"name": "Amul Pasteurised Butter", "brand": "Amul", "weight_g": 500, "price_inr": 290, "category": "Dairy"},
+        {"name": "Britannia Butter", "brand": "Britannia", "weight_g": 500, "price_inr": 285, "category": "Dairy"}
+      ]
+    },
+    "expected": {
+      "unit_price": 57.0,
+      "unit": "per_100g",
+      "best_value": "Britannia Butter"
+    }
+  },
+  {
+    "id": "shrinkflation_001",
+    "type": "shrinkflation",
+    "description": "Detect shrinkflation: Lays Classic went from 60g to 50g at same price",
+    "input": {
+      "products": [
+        {
+          "name": "Lay's Classic Salted",
+          "brand": "PepsiCo",
+          "weight_g": 50,
+          "price_inr": 20,
+          "pack_variants": [
+            {"size": "60g", "price_inr": 20, "year": "2022"},
+            {"size": "50g", "price_inr": 20, "year": "2024"}
+          ],
+          "category": "Snacks"
+        }
+      ]
+    },
+    "expected": {
+      "shrinkflation_detected": true,
+      "product": "Lay's Classic Salted"
+    }
+  },
+  {
+    "id": "shrinkflation_002",
+    "type": "shrinkflation",
+    "description": "No shrinkflation: Parle G maintained 100g at ₹10",
+    "input": {
+      "products": [
+        {
+          "name": "Parle-G Glucose Biscuits",
+          "brand": "Parle",
+          "weight_g": 100,
+          "price_inr": 10,
+          "pack_variants": [
+            {"size": "100g", "price_inr": 10, "year": "2022"},
+            {"size": "100g", "price_inr": 10, "year": "2024"}
+          ],
+          "category": "Snacks"
+        }
+      ]
+    },
+    "expected": {
+      "shrinkflation_detected": false
+    }
+  },
+  {
+    "id": "receipt_ocr_001",
+    "type": "receipt_ocr",
+    "description": "Parse a typical BigBasket receipt",
+    "input": {
+      "ocr_text": "BIGBASKET\nDate: 15 Nov 2024\n---\nAmul Butter 500g x1   Rs. 290.00\nTata Salt 1kg x2      Rs. 48.00\nAashirvaad Atta 5kg   Rs. 310.00\nMother Dairy Milk 1L x3 Rs. 198.00\n---\nSubtotal              Rs. 846.00\nDiscount              Rs. 42.00\nGST                   Rs. 0.00\nTotal                 Rs. 804.00\nThank you!"
+    },
+    "expected": {
+      "items": [
+        {"name": "Amul Butter 500g", "total_price": 290},
+        {"name": "Tata Salt 1kg", "total_price": 48},
+        {"name": "Aashirvaad Atta 5kg", "total_price": 310},
+        {"name": "Mother Dairy Milk 1L", "total_price": 198}
+      ],
+      "grand_total": 804
+    }
+  },
+  {
+    "id": "receipt_ocr_002",
+    "type": "receipt_ocr",
+    "description": "Parse a Reliance Smart supermarket receipt with abbreviations",
+    "input": {
+      "ocr_text": "RELIANCE SMART\n16/11/2024 18:42\nFORTN RICE BRN 1L  144.90\nAML MILK TONED 1L   66.00\nTATA TEA GOLD 250G  85.00\nMDH RAJMA MASLA 50G 32.00\nBRIT MARIE GOLD 250 42.00\nSUBTOTAL           369.90\nDISCOUNT            18.50\nTOTAL              351.40"
+    },
+    "expected": {
+      "items": [
+        {"name": "Fortune Rice Bran Oil 1L", "total_price": 144.9},
+        {"name": "Amul Milk Toned 1L", "total_price": 66},
+        {"name": "Tata Tea Gold 250g", "total_price": 85}
+      ],
+      "grand_total": 351.4
+    }
+  },
+  {
+    "id": "review_screen_001",
+    "type": "review_screen",
+    "description": "Detect sponsored reviews in a launch-week product",
+    "input": {
+      "product_name": "NewBrand Protein Bar Chocolate 60g",
+      "reviews": [
+        "Amazing product! Best protein bar ever! 5 stars!!! (Day 1 of launch)",
+        "Life changing snack. I eat it every day. Great taste!!!! (Day 1)",
+        "Received complimentary sample, loved it! Highly recommend (Day 2)",
+        "Decent taste but slightly chewy texture. 3/5 for me.",
+        "My kid refuses to eat it. Flavour is too artificial. Would not rebuy.",
+        "Good protein content but expensive for the quantity.",
+        "Similar reviews popping up. Seems paid. Product is average at best."
+      ]
+    },
+    "expected": {
+      "has_suspicious": true,
+      "authenticity_score_max": 70
+    }
+  },
+  {
+    "id": "review_screen_002",
+    "type": "review_screen",
+    "description": "Genuine reviews for established product",
+    "input": {
+      "product_name": "Amul Taaza Toned Milk 1L",
+      "reviews": [
+        "Fresh and consistent quality. Been using for 3 years.",
+        "Good shelf life when stored properly.",
+        "Tastes slightly different from loose milk but convenient.",
+        "Slight sourness sometimes but overall reliable brand.",
+        "Best option for tea. Gives good froth.",
+        "Price increased recently but still affordable."
+      ]
+    },
+    "expected": {
+      "has_suspicious": false,
+      "authenticity_score_max": 100
+    }
+  }
+]

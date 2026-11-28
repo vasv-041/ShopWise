@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_002",
+  "type": "unit_math",
+  "description": "Compare Saffola Gold Oil 1L vs Bru Instant Coffee 50g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Saffola Gold Oil 1L",
+        "brand": "Saffola",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 185,
+        "category": "Oils"
+      },
+      {
+        "name": "Bru Instant Coffee 50g",
+        "brand": "Bru",
+        "weight_g": 50,
+        "volume_ml": null,
+        "price_inr": 165,
+        "category": "Beverages"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 18.5,
+    "unit": "per_100ml",
+    "best_value": "Saffola Gold Oil 1L"
+  }
+}

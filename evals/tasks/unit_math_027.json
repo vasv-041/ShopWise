@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_027",
+  "type": "unit_math",
+  "description": "Compare Amul Butter 500g vs Amul Pure Ghee 1L unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Amul Butter 500g",
+        "brand": "Amul",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 290,
+        "category": "Dairy"
+      },
+      {
+        "name": "Amul Pure Ghee 1L",
+        "brand": "Amul",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 610,
+        "category": "Dairy"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 58.0,
+    "unit": "per_100g",
+    "best_value": "Amul Butter 500g"
+  }
+}

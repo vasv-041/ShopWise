@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_028",
+  "type": "unit_math",
+  "description": "Compare Tata Salt 1kg vs Quaker Oats 500g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Tata Salt 1kg",
+        "brand": "Tata",
+        "weight_g": 1000,
+        "volume_ml": null,
+        "price_inr": 24,
+        "category": "Spices"
+      },
+      {
+        "name": "Quaker Oats 500g",
+        "brand": "Quaker",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 109,
+        "category": "Grains"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 2.4,
+    "unit": "per_100g",
+    "best_value": "Tata Salt 1kg"
+  }
+}

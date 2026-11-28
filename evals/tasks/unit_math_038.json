@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_038",
+  "type": "unit_math",
+  "description": "Compare Red Label Tea 250g vs Tata Salt 1kg unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Red Label Tea 250g",
+        "brand": "Brooke Bond",
+        "weight_g": 250,
+        "volume_ml": null,
+        "price_inr": 90,
+        "category": "Beverages"
+      },
+      {
+        "name": "Tata Salt 1kg",
+        "brand": "Tata",
+        "weight_g": 1000,
+        "volume_ml": null,
+        "price_inr": 24,
+        "category": "Spices"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 2.4,
+    "unit": "per_100g",
+    "best_value": "Tata Salt 1kg"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_037",
+  "type": "unit_math",
+  "description": "Compare Saffola Gold Oil 1L vs Tata Tea Gold 250g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Saffola Gold Oil 1L",
+        "brand": "Saffola",
+        "weight_g": null,
+        "volume_ml": 1000,
+        "price_inr": 185,
+        "category": "Oils"
+      },
+      {
+        "name": "Tata Tea Gold 250g",
+        "brand": "Tata",
+        "weight_g": 250,
+        "volume_ml": null,
+        "price_inr": 85,
+        "category": "Beverages"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 18.5,
+    "unit": "per_100ml",
+    "best_value": "Saffola Gold Oil 1L"
+  }
+}

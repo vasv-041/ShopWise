@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_023",
+  "type": "unit_math",
+  "description": "Compare Catch Iodised Salt 500g vs Aashirvaad Atta 5kg unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Catch Iodised Salt 500g",
+        "brand": "Catch",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 15,
+        "category": "Spices"
+      },
+      {
+        "name": "Aashirvaad Atta 5kg",
+        "brand": "Aashirvaad",
+        "weight_g": 5000,
+        "volume_ml": null,
+        "price_inr": 310,
+        "category": "Grains"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 3.0,
+    "unit": "per_100g",
+    "best_value": "Catch Iodised Salt 500g"
+  }
+}

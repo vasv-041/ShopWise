@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_031",
+  "type": "unit_math",
+  "description": "Compare Quaker Oats 500g vs Bru Instant Coffee 50g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Quaker Oats 500g",
+        "brand": "Quaker",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 109,
+        "category": "Grains"
+      },
+      {
+        "name": "Bru Instant Coffee 50g",
+        "brand": "Bru",
+        "weight_g": 50,
+        "volume_ml": null,
+        "price_inr": 165,
+        "category": "Beverages"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 21.8,
+    "unit": "per_100g",
+    "best_value": "Quaker Oats 500g"
+  }
+}

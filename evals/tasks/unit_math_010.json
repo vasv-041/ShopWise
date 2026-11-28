@@ -1,0 +1,30 @@
+{
+  "id": "unit_math_010",
+  "type": "unit_math",
+  "description": "Compare Mother Dairy Desi Ghee 500ml vs Catch Iodised Salt 500g unit price",
+  "input": {
+    "products": [
+      {
+        "name": "Mother Dairy Desi Ghee 500ml",
+        "brand": "Mother Dairy",
+        "weight_g": null,
+        "volume_ml": 500,
+        "price_inr": 390,
+        "category": "Dairy"
+      },
+      {
+        "name": "Catch Iodised Salt 500g",
+        "brand": "Catch",
+        "weight_g": 500,
+        "volume_ml": null,
+        "price_inr": 15,
+        "category": "Spices"
+      }
+    ]
+  },
+  "expected": {
+    "unit_price": 3.0,
+    "unit": "per_100ml",
+    "best_value": "Catch Iodised Salt 500g"
+  }
+}
