@@ -86,10 +86,12 @@ Current task files are a starter dataset, not 100 completed or independently val
 
 ## ElevenLabs Voice Integration
 
-Voice mode can use ElevenLabs Conversational AI when credentials and an agent are configured:
+Voice mode uses the official ElevenLabs Conversational AI React SDK and is required for the buildathon voice demo:
 - Speak product names in-store for instant comparison
 - Voice feedback on best-value verdict
 - Ambiguity handling eval: spoken quantities like *"two and a half pounds"* tested across all models
+
+Configure `ELEVENLABS_API_KEY` and `ELEVENLABS_AGENT_ID` in `backend/.env`. The backend uses the API key to request a short-lived signed session URL; the key is never sent to the browser. Create/configure an ElevenLabs Conversational AI agent with the ShopWise shopping-assistant instructions, then restart the backend after setting these values. Microphone access and a secure browser context (HTTPS, or localhost) are required.
 
 ---
 
@@ -120,7 +122,7 @@ cd backend
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-copy .env.example .env # configure Nasiko router and optional ElevenLabs credentials
+copy .env.example .env # configure Nasiko router and required ElevenLabs voice credentials
 uvicorn main:app --reload
 
 # Frontend
@@ -166,3 +168,4 @@ ShopWise/
 │   └── results/                 # Eval run outputs
 └── README.md
 ```
+
